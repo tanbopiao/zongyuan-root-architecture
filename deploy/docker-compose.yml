@@ -1,0 +1,30 @@
+services:
+  llm-gateway:
+    build: ./services
+    container_name: zr-llm-gateway
+    ports:
+      - "8888:8888"
+    environment:
+      - SERVICE_NAME=llm-gateway
+      - SERVICE_PORT=8888
+    command: ["python3", "mock_service.py", "--name", "llm-gateway", "--port", "8888"]
+
+  agent-dispatcher:
+    build: ./services
+    container_name: zr-agent-dispatcher
+    ports:
+      - "8887:8887"
+    environment:
+      - SERVICE_NAME=agent-dispatcher
+      - SERVICE_PORT=8887
+    command: ["python3", "mock_service.py", "--name", "agent-dispatcher", "--port", "8887"]
+
+  audit-logger:
+    build: ./services
+    container_name: zr-audit-logger
+    ports:
+      - "8886:8886"
+    environment:
+      - SERVICE_NAME=audit-logger
+      - SERVICE_PORT=8886
+    command: ["python3", "mock_service.py", "--name", "audit-logger", "--port", "8886"]

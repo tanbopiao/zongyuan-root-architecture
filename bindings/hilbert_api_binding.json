@@ -1,0 +1,37 @@
+{
+  "binding_id": "ZR-BIND-HILBERT-API-001",
+  "version": "1.0",
+  "description": "希尔伯特场态 × API 接口结构同构绑定（公开映射结构；签名与 Merkle 根值以内核只读区登记册为准）",
+  "mathematical_basis": {
+    "space": "Hilbert space H",
+    "elements": ["state_vector", "inner_product", "operator", "eigenvalue", "entanglement", "measurement_collapse", "density_matrix"]
+  },
+  "engineering_interfaces": {
+    "llm_gateway": {"port": 8888, "role": "state_preparation / request_construction"},
+    "agent_dispatcher": {"port": 8887, "role": "evolution / task_routing"},
+    "audit_logger": {"port": 8886, "role": "projection / audit_slicing"}
+  },
+  "axiom_to_corollary": [
+    {"axiom": "superposition", "corollary": "requests superpose before routing; no premature collapse"},
+    {"axiom": "unitary_evolution", "corollary": "task evolution is fully traceable; no information created or destroyed"},
+    {"axiom": "measurement", "corollary": "response is measurement; measurement leaves trace"},
+    {"axiom": "projection", "corollary": "audit is orthogonal projection of execution history; history unchanged"},
+    {"axiom": "density_matrix", "corollary": "load described as mixed state; scheduling by spectral decomposition"}
+  ],
+  "engineering_mappings": [
+    {"id": "M01", "hilbert": "state_preparation", "api": "request_construction", "gateway": "llm_gateway"},
+    {"id": "M02", "hilbert": "inner_product", "api": "semantic_routing_score", "gateway": "llm_gateway"},
+    {"id": "M03", "hilbert": "operator_evolution", "api": "task_routing", "gateway": "agent_dispatcher"},
+    {"id": "M04", "hilbert": "eigenvalue_spectrum", "api": "priority_quota_dispatch", "gateway": "agent_dispatcher"},
+    {"id": "M05", "hilbert": "entanglement", "api": "multi_agent_context_sharing", "gateway": "agent_dispatcher"},
+    {"id": "M06", "hilbert": "measurement_collapse", "api": "response_generation_final_commit", "gateway": "llm_gateway"},
+    {"id": "M07", "hilbert": "projection", "api": "audit_slicing", "gateway": "audit_logger"},
+    {"id": "M08", "hilbert": "density_matrix", "api": "mixed_state_load_balancing", "gateway": "llm_gateway"},
+    {"id": "M09", "hilbert": "unitarity_check", "api": "traceability_verification", "gateway": "audit_logger"},
+    {"id": "M10", "hilbert": "spectral_decomposition", "api": "load_partition", "gateway": "agent_dispatcher"}
+  ],
+  "lock": {
+    "method": "readonly_attribute + ed25519_signature + merkle_root_update",
+    "note": "signature and root values maintained in kernel readonly registry, not in this public repository"
+  }
+}
