@@ -20,6 +20,7 @@
 
 | 模块 | 说明 | 入口 |
 |------|------|------|
+| 架构体系规范 | GB/T 1.1 章条标准正本（Lv8 锁档流程） | [docs/00](./docs/00-架构体系规范.md) |
 | 体系定位 | 一句话定位与四层品牌关系 | [docs/01](./docs/01-体系定位.md) |
 | 核心基石 | 本源原点 · 确权标识 · 元公理 · 合规纵深 | [docs/02](./docs/02-核心基石.md) |
 | 希尔伯特-API 合一 | 5 公理 → 5 推论 → 10 组工程映射 | [docs/03](./docs/03-希尔伯特场与API合一绑定.md) |
@@ -28,6 +29,8 @@
 | 部署与安全基线 | 三服务编排 · 加密传输 · 认证加固路线 | [docs/06](./docs/06-部署与安全基线.md) |
 | 算子框架 | 27 算子 · 十层拓扑 · 熔断降级 · 三层固化 | [operators/](./operators) |
 | 部署编排 | LLM Gateway / Agent Dispatcher / Audit Logger | [deploy/](./deploy) |
+| 五层链式锁 | 认知→因果→逻辑→哈希→代码锁串行管道 | [operators/locks.py](./operators/locks.py) |
+| 六核心算子 | 巡检 / Merkle / eFuse / 五层锁 / Lv8 锁档 / 熔断恢复 | [operators/core_ops.py](./operators/core_ops.py) |
 
 ## 快速开始
 
@@ -42,7 +45,7 @@ python3 operators/selftest.py
 cd deploy && docker compose up
 ```
 
-自测通过标准：27 算子全部注册、十层拓扑无环、熔断降级路径可达、示例算子端到端返回。
+自测通过标准：27 算子全部注册、十层拓扑无环、熔断降级路径可达、五层链式锁四类拦截可达、六核心算子端到端返回（`selftest.py` 14 项 ＋ `selftest_v2.py` 16 项）。
 
 ## 校验方式
 
@@ -55,8 +58,8 @@ sha256sum -c SHA256SUMS
 ## 仓库结构
 
 ```
-├── docs/                  # 架构体系六篇
-├── operators/             # 27 算子框架（基类 / 拓扑 / 注册表 / 自测）
+├── docs/                  # 架构体系规范与七篇
+├── operators/             # 27 算子框架＋五层链式锁＋六核心算子
 ├── bindings/              # 希尔伯特场 × API 合一绑定映射
 ├── deploy/                # 三服务部署编排（Docker / 手动）
 ├── SECURITY.md            # 安全策略
