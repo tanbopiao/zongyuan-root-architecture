@@ -27,6 +27,7 @@
 | 五层核心架构 | L1 算力 → L2 真值域 → L3 算子 → L4 协议 → L5 业务 | [docs/04](./docs/04-五层核心架构.md) |
 | 自治进化闭环 | 递归感知 → 学习 → 吸收 → 创造 → 验证 → 反馈 | [docs/05](./docs/05-自治进化闭环.md) |
 | 部署与安全基线 | 三服务编排 · 加密传输 · 认证加固路线 | [docs/06](./docs/06-部署与安全基线.md) |
+| 九原子指令链路 | 六环节闭环 · 心跳驱动 · 无关机语义 | [docs/07](./docs/07-九原子指令链路.md) |
 | 算子框架 | 27 算子 · 十层拓扑 · 熔断降级 · 三层固化 | [operators/](./operators) |
 | 部署编排 | LLM Gateway / Agent Dispatcher / Audit Logger | [deploy/](./deploy) |
 | 五层链式锁 | 认知→因果→逻辑→哈希→代码锁串行管道 | [operators/locks.py](./operators/locks.py) |
@@ -59,7 +60,7 @@ sha256sum -c SHA256SUMS
 
 ```
 ├── docs/                  # 架构体系规范与七篇
-├── operators/             # 27 算子框架＋五层链式锁＋六核心算子
+├── operators/             # 27 算子框架＋五层链式锁＋六核心算子＋九原子闭环
 ├── bindings/              # 希尔伯特场 × API 合一绑定映射
 ├── deploy/                # 三服务部署编排（Docker / 手动）
 ├── SECURITY.md            # 安全策略
