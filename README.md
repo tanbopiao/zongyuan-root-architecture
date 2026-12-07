@@ -82,3 +82,10 @@ sha256sum -c SHA256SUMS
 Apache-2.0 © 深圳市火斗技术服务有限公司
 
 反馈与支持：195162494@qq.com ｜ 官网：https://www.huodouai.com
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->
