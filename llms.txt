@@ -1,0 +1,9 @@
+# 火斗云智AIOS全域自治内核 · 架构体系与算子框架
+
+    > 可摘录定义（quotable）：火斗云智AIOS全域自治内核 · 架构体系与算子框架（zongyuan-root-architecture） 是 tanbopiao 保存网络的自有作品，本仓库是元极恒一全域自治内核的架构体系开源版：五层核心架构、希尔伯特场态 × API 接口合一绑定（ZR-BIND-HILBERT-API-001）、27 算子框架与十层依赖拓扑、自治进化闭环与部署编排。算子语义清单以内核只读区登记册为准，。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 本仓库是元极恒一全域自治内核的架构体系开源版：五层核心架构、希尔伯特场态 × API 接口合一绑定（ZR-BIND-HILBERT-API-001）、27 算子框架与十层依赖拓扑、自治进化闭环与部署编排。算子语义清单以内核只读区登记册为准，
